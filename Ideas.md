@@ -1,0 +1,2 @@
+- [ ] txo.date: NULL=True &rArr; DEFAULT MAX_DATE()
+- [ ] txo.dateX: DATE (4) &rArr; SMALL INT (2)
